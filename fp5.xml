@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote  name="github"
+           fetch=".."
+           review="review.lineageos.org" />
+
+  <project path="device/fairphone/FP5" remote="github" name="PinkSerenity/android_device_fairphone_FP5" />
+  <project path="kernel/fairphone/qcm6490" remote="github" name="LineageOS/android_kernel_fairphone_qcm6490" />
+  <project path="vendor/fairphone/FP5" remote="github" name="TheMuppets/proprietary_vendor_fairphone_FP5" />
+</manifest>
